@@ -1,4 +1,8 @@
 const prompt = require('prompt-sync')();
+
+//poner constantes...
+
+
 let nomClient = prompt("Como te llamas? : ");
 let horesMaObra = prompt("cuantas hora hiciste? : ");
 let costPeces = Number(prompt("Cuanto dinero gastaste en piezas? (€) : "));

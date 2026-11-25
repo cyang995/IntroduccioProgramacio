@@ -3,6 +3,9 @@ let tipus = Number(prompt("Que tipus d'incidencia: (1-XARXA/2-HARDAWARE/3-SOFTWA
 let hores = Number(prompt("Les hores que han passat des que es va obrir la incidencia: "))
 let empresa = prompt("Eres de la empresa? (si/no): ")
 let servei = prompt("El servei del esta aturat? (si/no): ")
+
+// hacer un let termine fuera del switch para que se pueda usar en el switch
+
 let h = Number(0)
 switch (tipus) {
     case 1:

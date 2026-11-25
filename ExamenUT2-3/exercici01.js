@@ -1,12 +1,15 @@
 const prompt = require('prompt-sync')();
+
 const nomEmpresa = "NetLlevant";
 const any = 2026;
+
+// No hay que inicializar las variables
 let nomEquip = prompt("Nom de l'equip: ");
 let memoriaRAM = Number(prompt("Memoria RAM (GB): "));
 let capacitatDisc = Number(prompt("Capacitat del disc (GB): "));
 let anyCompra = Number(prompt("Any de compra:  "));
 let garantia = (prompt("Esta en garantia? (si/no):  "));
-
+    
 console.log("===NetLlevant INVENTARI===")
 console.log(`Equip: ${nomEquip}`)
 console.log(`RAM: ${memoriaRAM} (${memoriaRAM * 1024} MB)`)
