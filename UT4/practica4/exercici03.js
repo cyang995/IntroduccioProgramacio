@@ -1,0 +1,11 @@
+const prompt = require('prompt-sync')();
+let n1 = Number(prompt("Dime un numero entero y positivo: "))
+let n2 = Number(prompt("Dime un numero entero y positivo: "))
+let n3 = Number(prompt("Dime un numero entero y positivo: "))
+let n4 = Number(prompt("Dime un numero entero y positivo: "))
+let n5 = Number(prompt("Dime un numero entero y positivo: "))
+let n6 = Number(prompt("Dime un numero entero y positivo: "))
+let n7 = Number(prompt("Dime un numero entero y positivo: "))
+let n8 = Number(prompt("Dime un numero entero y positivo: "))
+let n9 = Number(prompt("Dime un numero entero y positivo: "))
+let n10 = Number(prompt("Dime un numero entero y positivo: "))
