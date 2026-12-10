@@ -13,5 +13,5 @@ if (numMesures >= 3 && numMesures <= 10) {
         }
         i++;
     }
-}
+}  
 else { console.log("Error: El nombre de mesures ha de ser entre 3 i 10."); }
